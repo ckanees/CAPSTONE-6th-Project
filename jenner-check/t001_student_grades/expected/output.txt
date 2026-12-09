@@ -1,0 +1,29 @@
+                                                   The Jenner System             08:42 Wednesday, December 9, 2026     1
+
+                                                Roll_
+                                         Obs     no      Name        Percentage
+
+                                          1      101     Vikram          85
+                                          2      102     Vijay           90
+                                          3      103     Manoj           78
+                                          4      104     Sruthy          90
+                                          5      105     Hemalath        98
+                                          6      106     Raju            92
+                                          7      107     Anees           58
+                                          8      108     Lessly          91
+
+                                                   The Jenner System             08:42 Wednesday, December 9, 2026     2
+
+                                         Roll_
+                                  Obs     no      Name        Percentage    Grade
+
+                                   1      101     Vikram          85        Distincti
+                                   2      102     Vijay           90        Distincti
+                                   3      103     Manoj           78        FirstClas
+                                   4      104     Sruthy          90        Distincti
+                                   5      105     Hemalath        98        Distincti
+                                   6      106     Raju            92        Distincti
+                                   7      107     Anees           58        PassClass
+                                   8      108     Lessly          91        Distincti
+
+
