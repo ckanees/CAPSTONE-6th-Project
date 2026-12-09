@@ -1,0 +1,68 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5          /*Solving below Secanrio*/
+6          /*Take record of 8 students with their marks and assign grade to them as follow*/
+7          /*percentage greater than 35 and less than 60 Pass class*/
+8          /*percentage greater than 60 and less than 80 First class */
+9          /*percentage greater than 80 is distinction*/
+10         /* inputs should be roll_no, name, percentage */
+11         /* */
+12
+13         /*Data step for below student with marks*/
+14
+15         data student;
+16         input Roll_no $ Name $ Percentage $;
+17         datalines;
+26         ;
+27         run;
+NOTE: DATA WORK.STUDENT
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.STUDENT has 8 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+28
+29         /*Procedure and output step*/
+30         proc print data=student;
+31         run;
+NOTE: PROC PRINT data=WORK.STUDENT
+
+
+NOTE: There were 8 observations read from the data set WORK.STUDENT.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+32
+33         /*Code for Conditions*/
+34         data student1;
+35         set student;
+36         if Percentage > 34 and Percentage <60 then Grade="PassClass";
+37         else if Percentage >60 and Percentage <80 then Grade ="FirstClass";
+38         else if Percentage >80 then Grade = "Distinction";
+39         else Grade="Failed";
+40         proc print data=student1;
+NOTE: DATA WORK.STUDENT1
+
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+      36:4   36:24   37:9   37:28   38:9
+
+NOTE: There were 8 observations read from the data set WORK.STUDENT.
+NOTE: The data set WORK.STUDENT1 has 8 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+41         run;
+NOTE: PROC PRINT data=WORK.STUDENT1
+
+
+NOTE: There were 8 observations read from the data set WORK.STUDENT1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+42
+
